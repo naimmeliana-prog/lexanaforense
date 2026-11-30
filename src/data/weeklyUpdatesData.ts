@@ -13,11 +13,37 @@ export interface WeeklyForensicUpdate {
 }
 
 export const LAST_WEEKLY_SYNC_METADATA = {
-  lastCheckedIso: "2026-11-23T19:51:51.576Z",
+  lastCheckedIso: "2026-11-30T20:50:35.498Z",
   workflowSchedule: 'Cada lunes a las 08:00 UTC (.github/workflows/weekly-content-sync.yml)',
 };
 
 export const WEEKLY_FORENSIC_UPDATES: WeeklyForensicUpdate[] = [
+  {
+    "id": "wk-pmid-43077211",
+    "externalId": "PMID:43077211",
+    "syncedAt": "2026-11-30T20:50:35.498Z",
+    "source": "PubMed / NCBI Forensic Nursing",
+    "titleSpanish": "[Actualización Científica] A beeswax-coated cellulose paper disc device: a sustainable microextraction platform for the determination of PDE-5 inhibitors in biological matrices",
+    "originalTitle": "A beeswax-coated cellulose paper disc device: a sustainable microextraction platform for the determination of PDE-5 inhibitors in biological matrices",
+    "publicationDate": "2026 Nov 24",
+    "authorsOrInstitution": "Sonali et al. (Anal Methods)",
+    "clinicalSummarySpanish": "Publicación científica reciente indexada en PubMed sobre práctica clínica en enfermería forense, preservación de evidencias o atención informada en el trauma (SANE/DFSA).",
+    "practicalNursingTakeaway": "Revisa el artículo original en PubMed para contrastar los hallazgos con los protocolos de los Institutos de Medicina Legal (IMLCF) y las guías de la IAFN.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43077211/"
+  },
+  {
+    "id": "wk-pmid-43071520",
+    "externalId": "PMID:43071520",
+    "syncedAt": "2026-11-30T20:50:35.498Z",
+    "source": "PubMed / NCBI Forensic Nursing",
+    "titleSpanish": "[Actualización Científica] Global Publication Trends in Forensic Nursing: A Bibliometric Analysis With a Focus on African Scholarly Output",
+    "originalTitle": "Global Publication Trends in Forensic Nursing: A Bibliometric Analysis With a Focus on African Scholarly Output",
+    "publicationDate": "2026 Nov 23",
+    "authorsOrInstitution": "Mulakoli F et al. (J Forensic Nurs)",
+    "clinicalSummarySpanish": "Publicación científica reciente indexada en PubMed sobre práctica clínica en enfermería forense, preservación de evidencias o atención informada en el trauma (SANE/DFSA).",
+    "practicalNursingTakeaway": "Revisa el artículo original en PubMed para contrastar los hallazgos con los protocolos de los Institutos de Medicina Legal (IMLCF) y las guías de la IAFN.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43071520/"
+  },
   {
     "id": "wk-pmid-43000654",
     "externalId": "PMID:43000654",
