@@ -13,11 +13,50 @@ export interface WeeklyForensicUpdate {
 }
 
 export const LAST_WEEKLY_SYNC_METADATA = {
-  lastCheckedIso: "2026-11-30T20:50:35.498Z",
+  lastCheckedIso: "2026-12-07T21:26:21.460Z",
   workflowSchedule: 'Cada lunes a las 08:00 UTC (.github/workflows/weekly-content-sync.yml)',
 };
 
 export const WEEKLY_FORENSIC_UPDATES: WeeklyForensicUpdate[] = [
+  {
+    "id": "wk-pmid-43125924",
+    "externalId": "PMID:43125924",
+    "syncedAt": "2026-12-07T21:26:21.460Z",
+    "source": "PubMed / NCBI Forensic Nursing",
+    "titleSpanish": "[Actualización Científica] Drug-facilitated sexual assault in a clinical-forensic sample: Victimization, assault features, and memory characteristics",
+    "originalTitle": "Drug-facilitated sexual assault in a clinical-forensic sample: Victimization, assault features, and memory characteristics",
+    "publicationDate": "2026 Nov 30",
+    "authorsOrInstitution": "Moya-García P et al. (J Forensic Leg Med)",
+    "clinicalSummarySpanish": "Publicación científica reciente indexada en PubMed sobre práctica clínica en enfermería forense, preservación de evidencias o atención informada en el trauma (SANE/DFSA).",
+    "practicalNursingTakeaway": "Revisa el artículo original en PubMed para contrastar los hallazgos con los protocolos de los Institutos de Medicina Legal (IMLCF) y las guías de la IAFN.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43125924/"
+  },
+  {
+    "id": "wk-pmid-43118241",
+    "externalId": "PMID:43118241",
+    "syncedAt": "2026-12-07T21:26:21.460Z",
+    "source": "PubMed / NCBI Forensic Nursing",
+    "titleSpanish": "[Actualización Científica] Recommendations for Equitable Injury Documentation: Alternate Light-Assisted Assessment of Skin Trauma (AtLAAST)",
+    "originalTitle": "Recommendations for Equitable Injury Documentation: Alternate Light-Assisted Assessment of Skin Trauma (AtLAAST)",
+    "publicationDate": "2026 Dec 1",
+    "authorsOrInstitution": "Scafide KN et al. (J Forensic Nurs)",
+    "clinicalSummarySpanish": "Publicación científica reciente indexada en PubMed sobre práctica clínica en enfermería forense, preservación de evidencias o atención informada en el trauma (SANE/DFSA).",
+    "practicalNursingTakeaway": "Revisa el artículo original en PubMed para contrastar los hallazgos con los protocolos de los Institutos de Medicina Legal (IMLCF) y las guías de la IAFN.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43118241/"
+  },
+  {
+    "id": "wk-pmid-43117769",
+    "externalId": "PMID:43117769",
+    "syncedAt": "2026-12-07T21:26:21.460Z",
+    "source": "PubMed / NCBI Forensic Nursing",
+    "titleSpanish": "[Actualización Científica] Emergency department visits for alleged spiking: a prospective analytical study",
+    "originalTitle": "Emergency department visits for alleged spiking: a prospective analytical study",
+    "publicationDate": "2026 Dec 1",
+    "authorsOrInstitution": "Lyphout CAF et al. (Clin Toxicol (Phila))",
+    "clinicalSummarySpanish": "Publicación científica reciente indexada en PubMed sobre práctica clínica en enfermería forense, preservación de evidencias o atención informada en el trauma (SANE/DFSA).",
+    "practicalNursingTakeaway": "Revisa el artículo original en PubMed para contrastar los hallazgos con los protocolos de los Institutos de Medicina Legal (IMLCF) y las guías de la IAFN.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43117769/"
+  },
   {
     "id": "wk-pmid-43077211",
     "externalId": "PMID:43077211",
