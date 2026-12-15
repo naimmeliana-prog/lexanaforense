@@ -13,11 +13,50 @@ export interface WeeklyForensicUpdate {
 }
 
 export const LAST_WEEKLY_SYNC_METADATA = {
-  lastCheckedIso: "2026-12-07T21:26:21.460Z",
+  lastCheckedIso: "2026-12-15T04:31:56.603Z",
   workflowSchedule: 'Cada lunes a las 08:00 UTC (.github/workflows/weekly-content-sync.yml)',
 };
 
 export const WEEKLY_FORENSIC_UPDATES: WeeklyForensicUpdate[] = [
+  {
+    "id": "wk-pmid-43167994",
+    "externalId": "PMID:43167994",
+    "syncedAt": "2026-12-15T04:31:56.603Z",
+    "source": "PubMed / NCBI Forensic Nursing",
+    "titleSpanish": "[Actualización Científica] Forensic Detection of Ketamine in Drug-Facilitated Crime Investigations",
+    "originalTitle": "Forensic Detection of Ketamine in Drug-Facilitated Crime Investigations",
+    "publicationDate": "2026 Dec 11",
+    "authorsOrInstitution": "Reidy LJ et al. (J Anal Toxicol)",
+    "clinicalSummarySpanish": "Publicación científica reciente indexada en PubMed sobre práctica clínica en enfermería forense, preservación de evidencias o atención informada en el trauma (SANE/DFSA).",
+    "practicalNursingTakeaway": "Revisa el artículo original en PubMed para contrastar los hallazgos con los protocolos de los Institutos de Medicina Legal (IMLCF) y las guías de la IAFN.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43167994/"
+  },
+  {
+    "id": "wk-pmid-43165511",
+    "externalId": "PMID:43165511",
+    "syncedAt": "2026-12-15T04:31:56.603Z",
+    "source": "PubMed / NCBI Forensic Nursing",
+    "titleSpanish": "[Actualización Científica] Alkyl Nitrate (Poppers) to Facilitate Sexual Assault of a Minor: A Case Study",
+    "originalTitle": "Alkyl Nitrate (Poppers) to Facilitate Sexual Assault of a Minor: A Case Study",
+    "publicationDate": "2026 Dec 10",
+    "authorsOrInstitution": "Montoya L et al. (J Forensic Nurs)",
+    "clinicalSummarySpanish": "Publicación científica reciente indexada en PubMed sobre práctica clínica en enfermería forense, preservación de evidencias o atención informada en el trauma (SANE/DFSA).",
+    "practicalNursingTakeaway": "Revisa el artículo original en PubMed para contrastar los hallazgos con los protocolos de los Institutos de Medicina Legal (IMLCF) y las guías de la IAFN.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43165511/"
+  },
+  {
+    "id": "wk-pmid-43149914",
+    "externalId": "PMID:43149914",
+    "syncedAt": "2026-12-15T04:31:56.603Z",
+    "source": "PubMed / NCBI Forensic Nursing",
+    "titleSpanish": "[Actualización Científica] From Vulnerability to Care: A Qualitative Exploration of Sexual Consent, Drug-Facilitated Sexual Assault, and Prevention Strategies in Chemsex",
+    "originalTitle": "From Vulnerability to Care: A Qualitative Exploration of Sexual Consent, Drug-Facilitated Sexual Assault, and Prevention Strategies in Chemsex",
+    "publicationDate": "2026 Dec 7",
+    "authorsOrInstitution": "Bernal M et al. (Arch Sex Behav)",
+    "clinicalSummarySpanish": "Publicación científica reciente indexada en PubMed sobre práctica clínica en enfermería forense, preservación de evidencias o atención informada en el trauma (SANE/DFSA).",
+    "practicalNursingTakeaway": "Revisa el artículo original en PubMed para contrastar los hallazgos con los protocolos de los Institutos de Medicina Legal (IMLCF) y las guías de la IAFN.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43149914/"
+  },
   {
     "id": "wk-pmid-43125924",
     "externalId": "PMID:43125924",
