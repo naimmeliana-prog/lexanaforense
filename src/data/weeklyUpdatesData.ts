@@ -13,7 +13,7 @@ export interface WeeklyForensicUpdate {
 }
 
 export const LAST_WEEKLY_SYNC_METADATA = {
-  lastCheckedIso: "2026-12-15T04:31:56.603Z",
+  lastCheckedIso: "2026-12-21T17:36:00.285Z",
   workflowSchedule: 'Cada lunes a las 08:00 UTC (.github/workflows/weekly-content-sync.yml)',
 };
 
