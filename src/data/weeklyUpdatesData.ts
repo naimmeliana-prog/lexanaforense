@@ -13,11 +13,24 @@ export interface WeeklyForensicUpdate {
 }
 
 export const LAST_WEEKLY_SYNC_METADATA = {
-  lastCheckedIso: "2026-12-21T17:36:00.285Z",
+  lastCheckedIso: "2026-12-28T18:35:17.731Z",
   workflowSchedule: 'Cada lunes a las 08:00 UTC (.github/workflows/weekly-content-sync.yml)',
 };
 
 export const WEEKLY_FORENSIC_UPDATES: WeeklyForensicUpdate[] = [
+  {
+    "id": "wk-pmid-43231273",
+    "externalId": "PMID:43231273",
+    "syncedAt": "2026-12-28T18:35:17.731Z",
+    "source": "PubMed / NCBI Forensic Nursing",
+    "titleSpanish": "[Actualización Científica] Practicing at the Intersection of Care and Justice: A Scoping Review of Sexual Assault Nurse Examiners' Experiences",
+    "originalTitle": "Practicing at the Intersection of Care and Justice: A Scoping Review of Sexual Assault Nurse Examiners' Experiences",
+    "publicationDate": "2026 Dec 22",
+    "authorsOrInstitution": "Callari Robinson JF et al. (J Emerg Nurs)",
+    "clinicalSummarySpanish": "Publicación científica reciente indexada en PubMed sobre práctica clínica en enfermería forense, preservación de evidencias o atención informada en el trauma (SANE/DFSA).",
+    "practicalNursingTakeaway": "Revisa el artículo original en PubMed para contrastar los hallazgos con los protocolos de los Institutos de Medicina Legal (IMLCF) y las guías de la IAFN.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43231273/"
+  },
   {
     "id": "wk-pmid-43167994",
     "externalId": "PMID:43167994",
